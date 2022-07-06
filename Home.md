@@ -1,3 +1,3 @@
-[Installation](/Installation)
-[Usage](/Usage)
-[Examples](/Examples)
+* [Installation](/Installation)
+* [Usage](/Usage)
+* [Examples](/Examples)
