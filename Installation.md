@@ -33,4 +33,4 @@ dotnet run
 
 # Usage
 
-Next, learn how to [use Route Sixty-Sink](/Usage)
+Next, learn how to [use Route Sixty-Sink](https://github.com/mandiant/route-sixty-sink/wiki/Usage)
