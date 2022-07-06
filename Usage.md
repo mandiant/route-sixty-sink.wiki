@@ -19,7 +19,7 @@
 (dotnet run -- |./RouteSixtySink.exe) <command> <options>
 ```
 
-### :tools:️ ASP.NET Core Options
+### ASP.NET Core Options
 
 `aspnetcore`
 
@@ -33,7 +33,7 @@ Given a .NET web application built using the ASP.NET Core MVC framework, Route S
 - `-e` `--endpoint` Service endpoint for RouteRunner to target.
 - `--failcodes` Fail codes for RouteRunner to identify invalid routes.
 
-### :tools:️ ASP.NET Pages Usage
+### ASP.NET Pages Usage
 
 `aspnetpages`
 
@@ -51,7 +51,7 @@ Runs SinkFinder without route finding capability
 - `-i` `--input` **\[Required\]** Input DLL or directory of DLLs to query for sinks.
 - `-d` `--dependencies` **\[Required\]** DLL or directory of DLLs with which to use as the input DLLs' dependencies.
 
-### :tools:️ ClassDiscovery Usage
+### ClassDiscovery Usage
 
 `discovery`
 
