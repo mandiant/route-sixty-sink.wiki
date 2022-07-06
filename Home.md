@@ -1,1 +1,3 @@
-Welcome to the route-sixty-sink wiki!
+[Installation](/Installation)
+[Usage](/Usage)
+[Examples](/Examples)
