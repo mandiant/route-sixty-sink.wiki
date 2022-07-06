@@ -42,7 +42,7 @@ Given .NET web application built using the classic ASP pages, Route Sixty-Sink w
 - `-i` `--input` **\[Required\]** Input ASPX, ASHX, or ASCX page or directory of pages to parse. Route Sixty-Sink will identify the classes used in these pages and recursively search for sinks.
 - `-d` `--dependencies` **\[Required\]** DLL or directory of DLLs with which to use as the input pages' dependencies.
 
-### :tools:️ SinkFinder Usage
+### SinkFinder Usage
 
 `sinkfinder`
 
